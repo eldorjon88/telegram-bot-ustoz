@@ -32,3 +32,5 @@ samconfig.toml
 .ionide
 
 # End of https://www.toptal.com/developers/gitignore/api/visualstudiocode,sam+config
+
+config.py
